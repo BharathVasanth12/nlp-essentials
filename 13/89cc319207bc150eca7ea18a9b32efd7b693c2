@@ -1,0 +1,14 @@
+README.md
+  h_e8785b7a9ac0be 1,4,57
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.5.9",
+  "base_commit_sha": "1389cc319207bc150eca7ea18a9b32efd7b693c2",
+  "prompts": {},
+  "humans": {
+    "h_e8785b7a9ac0be": {
+      "author": "BharathVasanth12 <bharath.vasanthkumar@gmail.com>"
+    }
+  }
+}
