@@ -1,0 +1,10 @@
+nltk
+pandas
+scikit-learn
+gensim
+beautifulsoup4
+lxml
+matplotlib
+joblib
+streamlit
+sentence-transformers
