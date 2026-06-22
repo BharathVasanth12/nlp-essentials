@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Natural Language Processing Playground
 
 A comprehensive Jupyter notebook for learning and experimenting with Natural Language Processing (NLP) fundamentals.
@@ -53,3 +54,7 @@ The notebook is organized into sections covering:
 - Code examples include comparisons between different techniques
 - Visualizations help understand embeddings and text relationships
 
+=======
+# nlp-essentials
+A hands-on NLP learning playground covering text preprocessing, feature extraction, embeddings (Word2Vec, FastText, transformers), and classification. Build intuition for NLP fundamentals through side-by-side comparisons and practical examples.
+>>>>>>> 8d2219a62993f50f96ace52581eeaaa381c0ee9f
