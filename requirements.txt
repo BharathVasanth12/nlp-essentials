@@ -8,3 +8,6 @@ matplotlib
 joblib
 streamlit
 sentence-transformers
+tensorflow
+datasets
+transformers
